@@ -1,0 +1,452 @@
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\appsettings.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\appsettings.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\appsettings.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.BankWebApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.BankWebApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.build.BankWebApp.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BankWebApp.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BankWebApp.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\appsettings.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\BankWebApp.staticwebassets.runtime.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\BankWebApp.exe
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\BankWebApp.deps.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\BankWebApp.runtimeconfig.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\BankWebApp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\BankWebApp.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\RestSharp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfoInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.AssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.RazorAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\scopedcss\bundle\BankWebApp.styles.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.BankWebApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.BankWebApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.build.BankWebApp.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BankWebApp.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BankWebApp.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.csproj.Up2Date
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\refint\BankWebApp.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\BankWebApp.genruntimeconfig.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BankWebApp\obj\Debug\net8.0\ref\BankWebApp.dll

@@ -1,0 +1,5275 @@
+{
+  "Version": 1,
+  "Hash": "vBrbMplIjQUy6a/yp2F7SUOC7hhGAjL4LTGrPSWzF/g=",
+  "Source": "BankWebApp",
+  "BasePath": "_content/BankWebApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BankWebApp\\wwwroot",
+      "Source": "BankWebApp",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\Images\\default-profile.png",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "Images/default-profile#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "78lu5u9n5c",
+      "Integrity": "93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\default-profile.png"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\style.css",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7zabnqnyy8",
+      "Integrity": "UxtbZSUFL2hAtDuNy85F0iNRI4N076ZkQxaHFFqZjhM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\1eef8c14-c766-45d9-aaa0-a6fea821aba5.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/1eef8c14-c766-45d9-aaa0-a6fea821aba5#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2bd85ts4ix",
+      "Integrity": "Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\1eef8c14-c766-45d9-aaa0-a6fea821aba5.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\28cf7cb2-ff48-4551-9665-cc178382afe2.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/28cf7cb2-ff48-4551-9665-cc178382afe2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "eo2j1ausiy",
+      "Integrity": "Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\28cf7cb2-ff48-4551-9665-cc178382afe2.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\2b3ba9a2-61d4-43c1-be97-5da73c212766.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/2b3ba9a2-61d4-43c1-be97-5da73c212766#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "eo2j1ausiy",
+      "Integrity": "Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\2b3ba9a2-61d4-43c1-be97-5da73c212766.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\5aaef6bd-7184-4f11-bd68-0968a579ea17.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/5aaef6bd-7184-4f11-bd68-0968a579ea17#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\5aaef6bd-7184-4f11-bd68-0968a579ea17.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\657a42eb-d3b3-4536-9867-5287fe9230f1.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/657a42eb-d3b3-4536-9867-5287fe9230f1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\657a42eb-d3b3-4536-9867-5287fe9230f1.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\bd102614-d093-4db1-830e-0438f26f400f.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/bd102614-d093-4db1-830e-0438f26f400f#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\bd102614-d093-4db1-830e-0438f26f400f.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\c53c8974-ec99-40fe-9b83-239df825907f.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/c53c8974-ec99-40fe-9b83-239df825907f#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\c53c8974-ec99-40fe-9b83-239df825907f.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\e1617c06-774a-4cfe-b806-4be8f8898bd7.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/e1617c06-774a-4cfe-b806-4be8f8898bd7#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\e1617c06-774a-4cfe-b806-4be8f8898bd7.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/ebefd779-4a30-4fa6-ab04-a9f6d9aa4930#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\f69fcf87-7bad-47f7-a17d-8172780dae27.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/f69fcf87-7bad-47f7-a17d-8172780dae27#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\f69fcf87-7bad-47f7-a17d-8172780dae27.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\fc6827f0-319e-4838-8893-1fb8853cf18d.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/fc6827f0-319e-4838-8893-1fb8853cf18d#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7piz8kqh67",
+      "Integrity": "lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\fc6827f0-319e-4838-8893-1fb8853cf18d.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.png",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "78lu5u9n5c",
+      "Integrity": "93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.png"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_0876d5707b4c4380a45916ffdeaa2884.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_0876d5707b4c4380a45916ffdeaa2884#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "enbypafgmj",
+      "Integrity": "hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_0876d5707b4c4380a45916ffdeaa2884.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_0ef64bca8873488f879436abd4531f58.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_0ef64bca8873488f879436abd4531f58#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n4ic93nrgq",
+      "Integrity": "x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_0ef64bca8873488f879436abd4531f58.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_1afad120436a4af992335b69d3e56313.png",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_1afad120436a4af992335b69d3e56313#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "78lu5u9n5c",
+      "Integrity": "93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_1afad120436a4af992335b69d3e56313.png"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_1d8a1ce738974eb6861d0ce7a915724d.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_1d8a1ce738974eb6861d0ce7a915724d#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "enbypafgmj",
+      "Integrity": "hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_1d8a1ce738974eb6861d0ce7a915724d.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_2da6886d38e743a29ce2adead06dee90.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_2da6886d38e743a29ce2adead06dee90#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pb54opzx6s",
+      "Integrity": "9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_2da6886d38e743a29ce2adead06dee90.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_37254306631343999fc836c118f06633.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_37254306631343999fc836c118f06633#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pb54opzx6s",
+      "Integrity": "9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_37254306631343999fc836c118f06633.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_400684f950ea4f4ca0009100211dc924.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_400684f950ea4f4ca0009100211dc924#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xrf40wguk5",
+      "Integrity": "3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_400684f950ea4f4ca0009100211dc924.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_48ca21762e9e4e1a9fdee323146db7a1.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_48ca21762e9e4e1a9fdee323146db7a1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3rct5t5la9",
+      "Integrity": "MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_48ca21762e9e4e1a9fdee323146db7a1.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_49aaa0662f9c4ecd98aa898bfadb3423.webp",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_49aaa0662f9c4ecd98aa898bfadb3423#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "crhql79iha",
+      "Integrity": "mGLHmwh/nE/Rqq/06VKb3zBgKphyYmDeL+Fk/QpHigg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_49aaa0662f9c4ecd98aa898bfadb3423.webp"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_4c645e900b0a437b9063f0221bb8621d.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_4c645e900b0a437b9063f0221bb8621d#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3rct5t5la9",
+      "Integrity": "MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_4c645e900b0a437b9063f0221bb8621d.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_51ac4073d559416380d3d3998f7ee280.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_51ac4073d559416380d3d3998f7ee280#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xrf40wguk5",
+      "Integrity": "3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_51ac4073d559416380d3d3998f7ee280.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_531d508618814957a23f1b7056789614.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_531d508618814957a23f1b7056789614#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2bd85ts4ix",
+      "Integrity": "Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_531d508618814957a23f1b7056789614.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_5853860bf3bf40e89f8353837d8b6c7f.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_5853860bf3bf40e89f8353837d8b6c7f#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "enbypafgmj",
+      "Integrity": "hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_5853860bf3bf40e89f8353837d8b6c7f.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_5c4f19b82d9b4dd39265e68a5db2d53f.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_5c4f19b82d9b4dd39265e68a5db2d53f#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3rct5t5la9",
+      "Integrity": "MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_5c4f19b82d9b4dd39265e68a5db2d53f.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6359d79ae05a4a3ebc08044e4a815a08.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_6359d79ae05a4a3ebc08044e4a815a08#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pb54opzx6s",
+      "Integrity": "9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_6359d79ae05a4a3ebc08044e4a815a08.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6448ef9b20ad4d0c8fa21c14823b1146.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_6448ef9b20ad4d0c8fa21c14823b1146#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6851uhpjjz",
+      "Integrity": "tuKMjjtD+7VODa0Fog9aA174ShWgdCxMprHbRYAU8Wg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_6448ef9b20ad4d0c8fa21c14823b1146.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6796ab1314404c3196cbf4c875ecc84a.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_6796ab1314404c3196cbf4c875ecc84a#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3rct5t5la9",
+      "Integrity": "MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_6796ab1314404c3196cbf4c875ecc84a.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_70e395ae98134de3a093ef78fb38cc82.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_70e395ae98134de3a093ef78fb38cc82#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "enbypafgmj",
+      "Integrity": "hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_70e395ae98134de3a093ef78fb38cc82.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_73d2fab55c794bbd9b33a9214bb314f0.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_73d2fab55c794bbd9b33a9214bb314f0#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "enbypafgmj",
+      "Integrity": "hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_73d2fab55c794bbd9b33a9214bb314f0.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_75615373437547cc92ff0ba8c016b4ba.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_75615373437547cc92ff0ba8c016b4ba#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2bd85ts4ix",
+      "Integrity": "Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_75615373437547cc92ff0ba8c016b4ba.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_7885405176464d788bb1a930d9e5aeb0.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_7885405176464d788bb1a930d9e5aeb0#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pb54opzx6s",
+      "Integrity": "9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_7885405176464d788bb1a930d9e5aeb0.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_8b0b0ac0bd9e40cabc93c210d7ca87de#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3rct5t5la9",
+      "Integrity": "MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_94787bc06cc3486eab1df026ef992a0d.png",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_94787bc06cc3486eab1df026ef992a0d#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hnz1wlsltx",
+      "Integrity": "QwFJKRqNEFLRev3Q07TJ6CJHMSKqaJaDfPLjC1UiFL4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_94787bc06cc3486eab1df026ef992a0d.png"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_965aee3e69a84152ba94710949107229.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_965aee3e69a84152ba94710949107229#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n4ic93nrgq",
+      "Integrity": "x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_965aee3e69a84152ba94710949107229.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_9a4774d28064440f8ad966096c7f05a3.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_9a4774d28064440f8ad966096c7f05a3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "enbypafgmj",
+      "Integrity": "hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_9a4774d28064440f8ad966096c7f05a3.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_b84abf1fac174ea09a441ea752e9b88b.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_b84abf1fac174ea09a441ea752e9b88b#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "enbypafgmj",
+      "Integrity": "hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_b84abf1fac174ea09a441ea752e9b88b.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_bd050558fefb4b32999f4f74ab4b8a93.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_bd050558fefb4b32999f4f74ab4b8a93#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3rct5t5la9",
+      "Integrity": "MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_bd050558fefb4b32999f4f74ab4b8a93.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_cc026c6b8e4b48e28aef9f28a3456714.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_cc026c6b8e4b48e28aef9f28a3456714#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pb54opzx6s",
+      "Integrity": "9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_cc026c6b8e4b48e28aef9f28a3456714.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_cf4f0dd74ba0415cba074af10303ccbb.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_cf4f0dd74ba0415cba074af10303ccbb#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3rct5t5la9",
+      "Integrity": "MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_cf4f0dd74ba0415cba074af10303ccbb.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_d586a93da1494b85ab3412c25d685f76.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_d586a93da1494b85ab3412c25d685f76#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2bd85ts4ix",
+      "Integrity": "Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_d586a93da1494b85ab3412c25d685f76.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_dd76d6e125094116ab424f9874976d63.png",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_dd76d6e125094116ab424f9874976d63#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "78lu5u9n5c",
+      "Integrity": "93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_dd76d6e125094116ab424f9874976d63.png"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_e2a5d2c63b674de98bee0e52ddf0e666.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_e2a5d2c63b674de98bee0e52ddf0e666#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2bd85ts4ix",
+      "Integrity": "Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_e2a5d2c63b674de98bee0e52ddf0e666.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_e93ba0cb3dde44f689bf13517f5c576f.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_e93ba0cb3dde44f689bf13517f5c576f#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2bd85ts4ix",
+      "Integrity": "Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_e93ba0cb3dde44f689bf13517f5c576f.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_f291ffc9e6684bd984523023fc94f6b7.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_f291ffc9e6684bd984523023fc94f6b7#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pb54opzx6s",
+      "Integrity": "9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_f291ffc9e6684bd984523023fc94f6b7.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_fb3684414969416ba26d4c063717c8e4.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_fb3684414969416ba26d4c063717c8e4#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2bd85ts4ix",
+      "Integrity": "Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_fb3684414969416ba26d4c063717c8e4.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_ff90abfb597241febefcce07c79cae68.jpg",
+      "SourceId": "BankWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\",
+      "BasePath": "_content/BankWebApp",
+      "RelativePath": "uploads/pfp_ff90abfb597241febefcce07c79cae68#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4oh4jog630",
+      "Integrity": "dAVzx//OZIpbOCiJVTsl178YnUPU6NOz8T2QFTqyWu8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pfp_ff90abfb597241febefcce07c79cae68.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "Images/default-profile.78lu5u9n5c.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\Images\\default-profile.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24784"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "78lu5u9n5c"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/default-profile.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y="
+        }
+      ]
+    },
+    {
+      "Route": "Images/default-profile.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\Images\\default-profile.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24784"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y="
+        }
+      ]
+    },
+    {
+      "Route": "style.7zabnqnyy8.css",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "143"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UxtbZSUFL2hAtDuNy85F0iNRI4N076ZkQxaHFFqZjhM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7zabnqnyy8"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UxtbZSUFL2hAtDuNy85F0iNRI4N076ZkQxaHFFqZjhM="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "143"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UxtbZSUFL2hAtDuNy85F0iNRI4N076ZkQxaHFFqZjhM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UxtbZSUFL2hAtDuNy85F0iNRI4N076ZkQxaHFFqZjhM="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1eef8c14-c766-45d9-aaa0-a6fea821aba5.2bd85ts4ix.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\1eef8c14-c766-45d9-aaa0-a6fea821aba5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2bd85ts4ix"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/1eef8c14-c766-45d9-aaa0-a6fea821aba5.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1eef8c14-c766-45d9-aaa0-a6fea821aba5.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\1eef8c14-c766-45d9-aaa0-a6fea821aba5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/28cf7cb2-ff48-4551-9665-cc178382afe2.eo2j1ausiy.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\28cf7cb2-ff48-4551-9665-cc178382afe2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335651"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:24:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "eo2j1ausiy"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/28cf7cb2-ff48-4551-9665-cc178382afe2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/28cf7cb2-ff48-4551-9665-cc178382afe2.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\28cf7cb2-ff48-4551-9665-cc178382afe2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335651"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:24:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2b3ba9a2-61d4-43c1-be97-5da73c212766.eo2j1ausiy.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\2b3ba9a2-61d4-43c1-be97-5da73c212766.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335651"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:22:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "eo2j1ausiy"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/2b3ba9a2-61d4-43c1-be97-5da73c212766.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2b3ba9a2-61d4-43c1-be97-5da73c212766.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\2b3ba9a2-61d4-43c1-be97-5da73c212766.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335651"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:22:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tn1OPe+Ywk599NZKdTGKc8Qdcvf3fZTM4d4B4/y3B3E="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/5aaef6bd-7184-4f11-bd68-0968a579ea17.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\5aaef6bd-7184-4f11-bd68-0968a579ea17.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:23:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/5aaef6bd-7184-4f11-bd68-0968a579ea17.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/5aaef6bd-7184-4f11-bd68-0968a579ea17.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\5aaef6bd-7184-4f11-bd68-0968a579ea17.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:23:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/657a42eb-d3b3-4536-9867-5287fe9230f1.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\657a42eb-d3b3-4536-9867-5287fe9230f1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:21:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/657a42eb-d3b3-4536-9867-5287fe9230f1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/657a42eb-d3b3-4536-9867-5287fe9230f1.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\657a42eb-d3b3-4536-9867-5287fe9230f1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:21:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/bd102614-d093-4db1-830e-0438f26f400f.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\bd102614-d093-4db1-830e-0438f26f400f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/bd102614-d093-4db1-830e-0438f26f400f.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/bd102614-d093-4db1-830e-0438f26f400f.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\bd102614-d093-4db1-830e-0438f26f400f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/c53c8974-ec99-40fe-9b83-239df825907f.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\c53c8974-ec99-40fe-9b83-239df825907f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/c53c8974-ec99-40fe-9b83-239df825907f.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/c53c8974-ec99-40fe-9b83-239df825907f.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\c53c8974-ec99-40fe-9b83-239df825907f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:23:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:23:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e1617c06-774a-4cfe-b806-4be8f8898bd7.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\e1617c06-774a-4cfe-b806-4be8f8898bd7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Nov 2025 17:06:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/e1617c06-774a-4cfe-b806-4be8f8898bd7.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e1617c06-774a-4cfe-b806-4be8f8898bd7.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\e1617c06-774a-4cfe-b806-4be8f8898bd7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Nov 2025 17:06:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/f69fcf87-7bad-47f7-a17d-8172780dae27.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\f69fcf87-7bad-47f7-a17d-8172780dae27.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/f69fcf87-7bad-47f7-a17d-8172780dae27.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/f69fcf87-7bad-47f7-a17d-8172780dae27.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\f69fcf87-7bad-47f7-a17d-8172780dae27.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/fc6827f0-319e-4838-8893-1fb8853cf18d.7piz8kqh67.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\fc6827f0-319e-4838-8893-1fb8853cf18d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:22:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7piz8kqh67"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/fc6827f0-319e-4838-8893-1fb8853cf18d.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/fc6827f0-319e-4838-8893-1fb8853cf18d.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\fc6827f0-319e-4838-8893-1fb8853cf18d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "252130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 01 Nov 2025 18:22:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lf7oH84vf6WpoMWSqVbarY7UZszsxynaXe7+jojzigA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.78lu5u9n5c.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24784"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "78lu5u9n5c"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24784"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_0876d5707b4c4380a45916ffdeaa2884.enbypafgmj.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_0876d5707b4c4380a45916ffdeaa2884.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enbypafgmj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_0876d5707b4c4380a45916ffdeaa2884.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_0876d5707b4c4380a45916ffdeaa2884.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_0876d5707b4c4380a45916ffdeaa2884.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_0ef64bca8873488f879436abd4531f58.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_0ef64bca8873488f879436abd4531f58.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1095907"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_0ef64bca8873488f879436abd4531f58.n4ic93nrgq.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_0ef64bca8873488f879436abd4531f58.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1095907"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n4ic93nrgq"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_0ef64bca8873488f879436abd4531f58.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_1afad120436a4af992335b69d3e56313.78lu5u9n5c.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_1afad120436a4af992335b69d3e56313.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24784"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "78lu5u9n5c"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_1afad120436a4af992335b69d3e56313.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_1afad120436a4af992335b69d3e56313.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_1afad120436a4af992335b69d3e56313.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24784"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_1d8a1ce738974eb6861d0ce7a915724d.enbypafgmj.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_1d8a1ce738974eb6861d0ce7a915724d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enbypafgmj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_1d8a1ce738974eb6861d0ce7a915724d.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_1d8a1ce738974eb6861d0ce7a915724d.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_1d8a1ce738974eb6861d0ce7a915724d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_2da6886d38e743a29ce2adead06dee90.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_2da6886d38e743a29ce2adead06dee90.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_2da6886d38e743a29ce2adead06dee90.pb54opzx6s.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_2da6886d38e743a29ce2adead06dee90.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pb54opzx6s"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_2da6886d38e743a29ce2adead06dee90.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_37254306631343999fc836c118f06633.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_37254306631343999fc836c118f06633.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_37254306631343999fc836c118f06633.pb54opzx6s.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_37254306631343999fc836c118f06633.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pb54opzx6s"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_37254306631343999fc836c118f06633.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_400684f950ea4f4ca0009100211dc924.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_400684f950ea4f4ca0009100211dc924.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "957001"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_400684f950ea4f4ca0009100211dc924.xrf40wguk5.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_400684f950ea4f4ca0009100211dc924.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "957001"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xrf40wguk5"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_400684f950ea4f4ca0009100211dc924.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_48ca21762e9e4e1a9fdee323146db7a1.3rct5t5la9.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_48ca21762e9e4e1a9fdee323146db7a1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3rct5t5la9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_48ca21762e9e4e1a9fdee323146db7a1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_48ca21762e9e4e1a9fdee323146db7a1.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_48ca21762e9e4e1a9fdee323146db7a1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_49aaa0662f9c4ecd98aa898bfadb3423.crhql79iha.webp",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_49aaa0662f9c4ecd98aa898bfadb3423.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "212708"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mGLHmwh/nE/Rqq/06VKb3zBgKphyYmDeL+Fk/QpHigg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "crhql79iha"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_49aaa0662f9c4ecd98aa898bfadb3423.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mGLHmwh/nE/Rqq/06VKb3zBgKphyYmDeL+Fk/QpHigg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_49aaa0662f9c4ecd98aa898bfadb3423.webp",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_49aaa0662f9c4ecd98aa898bfadb3423.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "212708"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mGLHmwh/nE/Rqq/06VKb3zBgKphyYmDeL+Fk/QpHigg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mGLHmwh/nE/Rqq/06VKb3zBgKphyYmDeL+Fk/QpHigg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_4c645e900b0a437b9063f0221bb8621d.3rct5t5la9.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_4c645e900b0a437b9063f0221bb8621d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3rct5t5la9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_4c645e900b0a437b9063f0221bb8621d.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_4c645e900b0a437b9063f0221bb8621d.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_4c645e900b0a437b9063f0221bb8621d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_51ac4073d559416380d3d3998f7ee280.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_51ac4073d559416380d3d3998f7ee280.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "957001"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_51ac4073d559416380d3d3998f7ee280.xrf40wguk5.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_51ac4073d559416380d3d3998f7ee280.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "957001"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xrf40wguk5"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_51ac4073d559416380d3d3998f7ee280.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3Sh8/68JYdJFQ7zoi6dchitW72JMhZBPks/umyCCIMA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_531d508618814957a23f1b7056789614.2bd85ts4ix.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_531d508618814957a23f1b7056789614.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2bd85ts4ix"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_531d508618814957a23f1b7056789614.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_531d508618814957a23f1b7056789614.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_531d508618814957a23f1b7056789614.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_5853860bf3bf40e89f8353837d8b6c7f.enbypafgmj.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_5853860bf3bf40e89f8353837d8b6c7f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enbypafgmj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_5853860bf3bf40e89f8353837d8b6c7f.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_5853860bf3bf40e89f8353837d8b6c7f.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_5853860bf3bf40e89f8353837d8b6c7f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_5c4f19b82d9b4dd39265e68a5db2d53f.3rct5t5la9.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_5c4f19b82d9b4dd39265e68a5db2d53f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3rct5t5la9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_5c4f19b82d9b4dd39265e68a5db2d53f.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_5c4f19b82d9b4dd39265e68a5db2d53f.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_5c4f19b82d9b4dd39265e68a5db2d53f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_6359d79ae05a4a3ebc08044e4a815a08.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6359d79ae05a4a3ebc08044e4a815a08.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_6359d79ae05a4a3ebc08044e4a815a08.pb54opzx6s.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6359d79ae05a4a3ebc08044e4a815a08.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pb54opzx6s"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_6359d79ae05a4a3ebc08044e4a815a08.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_6448ef9b20ad4d0c8fa21c14823b1146.6851uhpjjz.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6448ef9b20ad4d0c8fa21c14823b1146.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1321563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tuKMjjtD+7VODa0Fog9aA174ShWgdCxMprHbRYAU8Wg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6851uhpjjz"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_6448ef9b20ad4d0c8fa21c14823b1146.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tuKMjjtD+7VODa0Fog9aA174ShWgdCxMprHbRYAU8Wg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_6448ef9b20ad4d0c8fa21c14823b1146.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6448ef9b20ad4d0c8fa21c14823b1146.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1321563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tuKMjjtD+7VODa0Fog9aA174ShWgdCxMprHbRYAU8Wg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tuKMjjtD+7VODa0Fog9aA174ShWgdCxMprHbRYAU8Wg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_6796ab1314404c3196cbf4c875ecc84a.3rct5t5la9.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6796ab1314404c3196cbf4c875ecc84a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3rct5t5la9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_6796ab1314404c3196cbf4c875ecc84a.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_6796ab1314404c3196cbf4c875ecc84a.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6796ab1314404c3196cbf4c875ecc84a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_70e395ae98134de3a093ef78fb38cc82.enbypafgmj.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_70e395ae98134de3a093ef78fb38cc82.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enbypafgmj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_70e395ae98134de3a093ef78fb38cc82.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_70e395ae98134de3a093ef78fb38cc82.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_70e395ae98134de3a093ef78fb38cc82.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_73d2fab55c794bbd9b33a9214bb314f0.enbypafgmj.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_73d2fab55c794bbd9b33a9214bb314f0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enbypafgmj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_73d2fab55c794bbd9b33a9214bb314f0.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_73d2fab55c794bbd9b33a9214bb314f0.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_73d2fab55c794bbd9b33a9214bb314f0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_75615373437547cc92ff0ba8c016b4ba.2bd85ts4ix.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_75615373437547cc92ff0ba8c016b4ba.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2bd85ts4ix"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_75615373437547cc92ff0ba8c016b4ba.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_75615373437547cc92ff0ba8c016b4ba.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_75615373437547cc92ff0ba8c016b4ba.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_7885405176464d788bb1a930d9e5aeb0.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_7885405176464d788bb1a930d9e5aeb0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_7885405176464d788bb1a930d9e5aeb0.pb54opzx6s.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_7885405176464d788bb1a930d9e5aeb0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pb54opzx6s"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_7885405176464d788bb1a930d9e5aeb0.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.3rct5t5la9.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3rct5t5la9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_94787bc06cc3486eab1df026ef992a0d.hnz1wlsltx.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_94787bc06cc3486eab1df026ef992a0d.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16246378"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QwFJKRqNEFLRev3Q07TJ6CJHMSKqaJaDfPLjC1UiFL4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hnz1wlsltx"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_94787bc06cc3486eab1df026ef992a0d.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QwFJKRqNEFLRev3Q07TJ6CJHMSKqaJaDfPLjC1UiFL4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_94787bc06cc3486eab1df026ef992a0d.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_94787bc06cc3486eab1df026ef992a0d.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16246378"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QwFJKRqNEFLRev3Q07TJ6CJHMSKqaJaDfPLjC1UiFL4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QwFJKRqNEFLRev3Q07TJ6CJHMSKqaJaDfPLjC1UiFL4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_965aee3e69a84152ba94710949107229.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_965aee3e69a84152ba94710949107229.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1095907"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_965aee3e69a84152ba94710949107229.n4ic93nrgq.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_965aee3e69a84152ba94710949107229.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1095907"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n4ic93nrgq"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_965aee3e69a84152ba94710949107229.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-x6uy+blSyDkunglsa3TjdbDIH1aGdd2BK42kj//hXP8="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_9a4774d28064440f8ad966096c7f05a3.enbypafgmj.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_9a4774d28064440f8ad966096c7f05a3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enbypafgmj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_9a4774d28064440f8ad966096c7f05a3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_9a4774d28064440f8ad966096c7f05a3.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_9a4774d28064440f8ad966096c7f05a3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_b84abf1fac174ea09a441ea752e9b88b.enbypafgmj.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_b84abf1fac174ea09a441ea752e9b88b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enbypafgmj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_b84abf1fac174ea09a441ea752e9b88b.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_b84abf1fac174ea09a441ea752e9b88b.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_b84abf1fac174ea09a441ea752e9b88b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "626212"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hn+0ZdMWbF2IzuOIOBW2ZbP0My9WPp5ybycZp3/ajJ4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_bd050558fefb4b32999f4f74ab4b8a93.3rct5t5la9.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_bd050558fefb4b32999f4f74ab4b8a93.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3rct5t5la9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_bd050558fefb4b32999f4f74ab4b8a93.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_bd050558fefb4b32999f4f74ab4b8a93.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_bd050558fefb4b32999f4f74ab4b8a93.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_cc026c6b8e4b48e28aef9f28a3456714.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_cc026c6b8e4b48e28aef9f28a3456714.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_cc026c6b8e4b48e28aef9f28a3456714.pb54opzx6s.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_cc026c6b8e4b48e28aef9f28a3456714.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pb54opzx6s"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_cc026c6b8e4b48e28aef9f28a3456714.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_cf4f0dd74ba0415cba074af10303ccbb.3rct5t5la9.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_cf4f0dd74ba0415cba074af10303ccbb.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3rct5t5la9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_cf4f0dd74ba0415cba074af10303ccbb.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_cf4f0dd74ba0415cba074af10303ccbb.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_cf4f0dd74ba0415cba074af10303ccbb.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "340136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MdFxyT5y9ByXRSvcrgmmLLvg8/xHL950trHTECaF87s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_d586a93da1494b85ab3412c25d685f76.2bd85ts4ix.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_d586a93da1494b85ab3412c25d685f76.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2bd85ts4ix"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_d586a93da1494b85ab3412c25d685f76.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_d586a93da1494b85ab3412c25d685f76.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_d586a93da1494b85ab3412c25d685f76.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_dd76d6e125094116ab424f9874976d63.78lu5u9n5c.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_dd76d6e125094116ab424f9874976d63.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24784"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "78lu5u9n5c"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_dd76d6e125094116ab424f9874976d63.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_dd76d6e125094116ab424f9874976d63.png",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_dd76d6e125094116ab424f9874976d63.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24784"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-93NpKLMzJZFUsZAzUGXGo6qECwQJeZ817mIywug+R2Y="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_e2a5d2c63b674de98bee0e52ddf0e666.2bd85ts4ix.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_e2a5d2c63b674de98bee0e52ddf0e666.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2bd85ts4ix"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_e2a5d2c63b674de98bee0e52ddf0e666.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_e2a5d2c63b674de98bee0e52ddf0e666.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_e2a5d2c63b674de98bee0e52ddf0e666.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_e93ba0cb3dde44f689bf13517f5c576f.2bd85ts4ix.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_e93ba0cb3dde44f689bf13517f5c576f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2bd85ts4ix"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_e93ba0cb3dde44f689bf13517f5c576f.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_e93ba0cb3dde44f689bf13517f5c576f.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_e93ba0cb3dde44f689bf13517f5c576f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_f291ffc9e6684bd984523023fc94f6b7.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_f291ffc9e6684bd984523023fc94f6b7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_f291ffc9e6684bd984523023fc94f6b7.pb54opzx6s.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_f291ffc9e6684bd984523023fc94f6b7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1535682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pb54opzx6s"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_f291ffc9e6684bd984523023fc94f6b7.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9X8PjX2h+6NpeNFkadr36sFDrnDo5oYNSYaDvYlL9LE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_fb3684414969416ba26d4c063717c8e4.2bd85ts4ix.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_fb3684414969416ba26d4c063717c8e4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2bd85ts4ix"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_fb3684414969416ba26d4c063717c8e4.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_fb3684414969416ba26d4c063717c8e4.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_fb3684414969416ba26d4c063717c8e4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2396026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Xm7/Dt/vGFcqJ4VGy1ryYBGvsd4alS3Pkol3XIwx8PI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_ff90abfb597241febefcce07c79cae68.4oh4jog630.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_ff90abfb597241febefcce07c79cae68.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17432749"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dAVzx//OZIpbOCiJVTsl178YnUPU6NOz8T2QFTqyWu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4oh4jog630"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pfp_ff90abfb597241febefcce07c79cae68.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dAVzx//OZIpbOCiJVTsl178YnUPU6NOz8T2QFTqyWu8="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pfp_ff90abfb597241febefcce07c79cae68.jpg",
+      "AssetFile": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_ff90abfb597241febefcce07c79cae68.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17432749"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dAVzx//OZIpbOCiJVTsl178YnUPU6NOz8T2QFTqyWu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 08:23:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dAVzx//OZIpbOCiJVTsl178YnUPU6NOz8T2QFTqyWu8="
+        }
+      ]
+    }
+  ]
+}

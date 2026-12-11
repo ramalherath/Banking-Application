@@ -1,0 +1,494 @@
+﻿@model API_Classes.SafeUserResponse
+@{
+    ViewData["Title"] = "Edit Profile";
+    var pic = string.IsNullOrWhiteSpace(Model.PictureUrl)
+        ? Url.Content("~/images/default-profile.png")
+        : Model.PictureUrl;
+}
+
+<div style="
+    min-height: 100vh;
+    padding: 80px 0 40px;
+    background:
+      radial-gradient(1100px 800px at 100% 10%, rgba(59,130,246,0.25) 0%, rgba(59,130,246,0) 65%),
+      radial-gradient(900px 700px at 0% 90%, rgba(20,184,166,0.22) 0%, rgba(20,184,166,0) 60%),
+      linear-gradient(145deg, #0a1a2c 0%, #1e293b 50%, #0a1a2c 100%);
+    font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+    position: relative;
+    overflow: hidden;
+    color: #e2e8f0;
+">
+
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background:
+          repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(59,130,246,0.03) 2px, rgba(59,130,246,0.03) 4px),
+          radial-gradient(circle at 50% 50%, rgba(0,0,0,0.4), transparent 75%);
+        opacity: 0.7;
+        pointer-events: none;
+        z-index: 0;
+    ">
+
+        <div style="position: absolute; top: 15%; left: 5%; width: 24px; height: 24px; background: #14b8a6; border-radius: 50%; box-shadow: 0 0 12px rgba(20,184,166,0.7); animation: float 5s ease-in-out infinite;"></div>
+        <div style="position: absolute; top: 55%; left: 85%; width: 20px; height: 20px; background: #0ea5e9; border-radius: 50%; box-shadow: 0 0 10px rgba(14,165,233,0.7); animation: float 7s ease-in-out infinite reverse;"></div>
+        <div style="position: absolute; top: 75%; left: 15%; width: 22px; height: 22px; background: #3b82f6; border-radius: 50%; box-shadow: 0 0 11px rgba(59,130,246,0.7); animation: float 6s ease-in-out infinite;"></div>
+        <div style="position: absolute; top: 40%; left: 90%; width: 18px; height: 18px; background: #f59e0b; border-radius: 50%; box-shadow: 0 0 9px rgba(245,158,11,0.7); animation: float 9s ease-in-out infinite reverse;"></div>
+
+        <div style="position: absolute; top: 25%; right: 10%; animation: sway 8s ease-in-out infinite;">
+            <div style="width: 24px; height: 24px; background: #10b981; border-radius: 50% 50% 0 0; position: relative;"></div>
+            <div style="position: absolute; top: 12px; left: -6px; width: 0; height: 0; border-left: 12px solid transparent; border-right: 12px solid transparent; border-top: 16px solid #059669; box-shadow: 0 0 8px rgba(16,185,129,0.6);"></div>
+        </div>
+        <div style="position: absolute; top: 65%; left: 5%; animation: sway 10s ease-in-out infinite reverse;">
+            <div style="width: 20px; height: 20px; background: #f59e0b; border-radius: 50% 50% 0 0; position: relative;"></div>
+            <div style="position: absolute; top: 10px; left: -5px; width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-top: 14px solid #d97706; box-shadow: 0 0 7px rgba(245,158,11,0.6);"></div>
+        </div>
+
+        <div style="position: absolute; top: 35%; left: 20%; width: 32px; height: 16px; background: linear-gradient(90deg, #10b981, #059669); border-radius: 4px; box-shadow: 0 0 6px rgba(16,185,129,0.5); animation: drift 12s linear infinite;">
+            <div style="position: absolute; top: 2px; left: 4px; width: 24px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+            <div style="position: absolute; top: 6px; left: 4px; width: 24px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+            <div style="position: absolute; top: 10px; left: 4px; width: 24px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+        </div>
+        <div style="position: absolute; top: 70%; right: 25%; width: 28px; height: 14px; background: linear-gradient(90deg, #3b82f6, #2563eb); border-radius: 4px; box-shadow: 0 0 6px rgba(59,130,246,0.5); animation: drift 14s linear infinite reverse;">
+            <div style="position: absolute; top: 2px; left: 4px; width: 20px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+            <div style="position: absolute; top: 5px; left: 4px; width: 20px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+            <div style="position: absolute; top: 9px; left: 4px; width: 20px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+        </div>
+
+        <div style="position: absolute; top: 45%; left: 75%; animation: pulse 5s ease-in-out infinite;">
+            <div style="width: 20px; height: 24px; background: #ef4444; border-radius: 2px; position: relative; box-shadow: 0 0 10px rgba(239,68,68,0.6);"></div>
+            <div style="position: absolute; top: -8px; left: 50%; transform: translateX(-50%); width: 12px; height: 12px; border: 2px solid #ef4444; border-bottom: none; border-radius: 12px 12px 0 0;"></div>
+            <div style="position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 2px; height: 8px; background: #ef4444;"></div>
+        </div>
+        <div style="position: absolute; top: 85%; right: 40%; animation: pulse 6s ease-in-out infinite reverse;">
+            <div style="width: 18px; height: 22px; background: #10b981; border-radius: 2px; position: relative; box-shadow: 0 0 9px rgba(16,185,129,0.6);"></div>
+            <div style="position: absolute; top: -7px; left: 50%; transform: translateX(-50%); width: 10px; height: 10px; border: 2px solid #10b981; border-bottom: none; border-radius: 10px 10px 0 0;"></div>
+            <div style="position: absolute; top: 7px; left: 50%; transform: translateX(-50%); width: 2px; height: 7px; background: #10b981;"></div>
+        </div>
+
+        <div style="position: absolute; top: 30%; right: 15%; width: 30px; height: 24px; border: 2px solid #ef4444; border-radius: 4px 4px 2px 2px; background: rgba(239,68,68,0.1); box-shadow: 0 0 15px rgba(239,68,68,0.6); animation: pulse 4s ease-in-out infinite;"></div>
+
+        <svg style="position: absolute; bottom: 10%; left: 50%; transform: translateX(-50%); width: 200px; height: 60px; opacity: 0.4; animation: wave 10s linear infinite;" viewBox="0 0 200 60">
+            <path d="M0 30 Q50 10 100 30 T200 30" stroke="#3b82f6" stroke-width="3" fill="none" />
+            <path d="M0 40 Q60 20 120 40 T200 40" stroke="#14b8a6" stroke-width="2" fill="none" opacity="0.7" />
+        </svg>
+    </div>
+    <main style="width: min(900px, 96vw); margin: 0 auto; position: relative; z-index: 1;">
+
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; padding: 16px; background: rgba(30,41,59,0.6); border-radius: 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.1);">
+            <h2 style="margin: 0; font-size: 2rem; font-weight: 800; color: #f8fafc; letter-spacing: -0.4px;">Edit Profile</h2>
+            <a href="javascript:history.back()" style="
+                padding: 12px 24px;
+                border-radius: 12px;
+                text-decoration: none;
+                background: linear-gradient(145deg, #64748b, #475569);
+                color: #fff;
+                font-weight: 700;
+                box-shadow: 0 10px 24px rgba(100,116,139,0.4);
+                transition: all 0.25s ease;
+            ">Back</a>
+        </div>
+
+
+        <section style="
+            padding: 48px;
+            border-radius: 32px;
+            background: linear-gradient(145deg, rgba(30,41,59,0.95), rgba(15,23,42,0.85));
+            border: 1px solid rgba(255,255,255,0.15);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4), 0 8px 20px rgba(0,0,0,0.25);
+            backdrop-filter: blur(16px);
+            transition: all 0.3s ease;
+            animation: entrance 0.8s ease-out;
+        ">
+            <form id="profileForm" method="post" asp-action="ProfileEdit" novalidate>
+                @* optional antiforgery token *@
+                @Html.AntiForgeryToken()
+
+                <input type="hidden" id="PictureUrl" name="PictureUrl" value="@Model.PictureUrl" />
+                <div style="display: grid; grid-template-columns: 1fr 3fr; gap: 24px;">
+                    <div style="text-align: center;">
+                        <img id="pfp" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 12px rgba(255,255,255,0.1);" src="@pic" alt="Profile picture"
+                             onerror="this.src='@Url.Content("~/images/default-profile.png")'; console.log('Profile image load failed');" />
+                        <div style="margin-top: 16px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Upload New Profile Picture</label>
+                            <input type="file" id="uploadPic" accept="image/*" style="
+                                width: 100%;
+                                padding: 12px;
+                                border-radius: 12px;
+                                border: 1px solid #334155;
+                                background: #0f172a;
+                                color: #e2e8f0;
+                            " />
+                            <button type="button" style="
+                                margin-top: 8px;
+                                width: 100%;
+                                padding: 12px 16px;
+                                border-radius: 12px;
+                                background: linear-gradient(145deg, #64748b, #475569);
+                                color: #fff;
+                                font-weight: 600;
+                                border: none;
+                                cursor: pointer;
+                                transition: all 0.25s ease;
+                                box-shadow: 0 6px 12px rgba(100,116,139,0.3);
+                            " onclick="uploadAndSet()">
+                                Upload
+                            </button>
+                        </div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px;">
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Name</label>
+                            <input name="Name" style="
+                                width: 100%;
+                                padding: 12px 16px;
+                                border-radius: 12px;
+                                border: 1px solid #334155;
+                                background: #0f172a;
+                                color: #e2e8f0;
+                                transition: all 0.2s ease;
+                            " value="@Model.Name" />
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Email</label>
+                            <input type="email" name="Email" style="
+                                width: 100%;
+                                padding: 12px 16px;
+                                border-radius: 12px;
+                                border: 1px solid #334155;
+                                background: #0f172a;
+                                color: #e2e8f0;
+                                transition: all 0.2s ease;
+                            " value="@Model.Email" />
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Phone</label>
+                            <input name="Phone" style="
+                                width: 100%;
+                                padding: 12px 16px;
+                                border-radius: 12px;
+                                border: 1px solid #334155;
+                                background: #0f172a;
+                                color: #e2e8f0;
+                                transition: all 0.2s ease;
+                            " value="@Model.Phone" />
+                        </div>
+                    </div>
+                </div>
+
+                <hr style="margin: 32px 0; border-color: rgba(255,255,255,0.1);" />
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px;">
+                    <div>
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Current Password (required only if setting a new password)</label>
+                        <input name="CurrentPassword" type="password" style="
+                            width: 100%;
+                            padding: 12px 16px;
+                            border-radius: 12px;
+                            border: 1px solid #334155;
+                            background: #0f172a;
+                            color: #e2e8f0;
+                            transition: all 0.2s ease;
+                        " autocomplete="current-password" />
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">New Password (optional)</label>
+                        <input name="NewPassword" type="password" style="
+                            width: 100%;
+                            padding: 12px 16px;
+                            border-radius: 12px;
+                            border: 1px solid #334155;
+                            background: #0f172a;
+                            color: #e2e8f0;
+                            transition: all 0.2s ease;
+                        " autocomplete="new-password" />
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Confirm New Password</label>
+                        <input id="ConfirmNewPassword" type="password" style="
+                            width: 100%;
+                            padding: 12px 16px;
+                            border-radius: 12px;
+                            border: 1px solid #334155;
+                            background: #0f172a;
+                            color: #e2e8f0;
+                            transition: all 0.2s ease;
+                        " autocomplete="new-password" />
+                    </div>
+                </div>
+                <div id="pwMismatch" style="margin-top: 8px; color: #fca5a5; font-weight: 600; display: none;">New password and confirmation do not match.</div>
+
+                <button type="submit" style="
+                    margin-top: 32px;
+                    width: 100%;
+                    padding: 16px 24px;
+                    border-radius: 14px;
+                    background: linear-gradient(145deg, #10b981, #059669);
+                    color: #fff;
+                    font-weight: 700;
+                    font-size: 1.1rem;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.25s ease;
+                    box-shadow: 0 10px 24px rgba(16,185,129,0.4);
+                ">
+                    Save Changes
+                </button>
+            </form>
+        </section>
+    </main>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const form = document.getElementById('profileForm');
+        const pwInput = document.querySelector('input[name="NewPassword"]');
+        const confirmInput = document.getElementById('ConfirmNewPassword');
+        const warn = document.getElementById('pwMismatch');
+
+        let msgArea = document.getElementById('ajaxMessage');
+        if (!msgArea) {
+            msgArea = document.createElement('div');
+            msgArea.id = 'ajaxMessage';
+            msgArea.style.margin = '16px 0 8px';
+            msgArea.style.fontWeight = '700';
+            form.parentElement.insertBefore(msgArea, form);
+        }
+
+        function showMessage(text, isError = false) {
+            if (!text) { msgArea.textContent = ''; msgArea.style.display = 'none'; return; }
+            msgArea.style.display = 'block';
+            msgArea.textContent = text;
+            msgArea.style.color = isError ? '#fca5a5' : '#bbf7d0';
+            msgArea.style.background = isError ? 'rgba(255,0,0,0.03)' : 'rgba(16,185,129,0.05)';
+            msgArea.style.padding = '10px';
+            msgArea.style.borderRadius = '8px';
+            msgArea.style.border = isError ? '1px solid rgba(255,0,0,0.08)' : '1px solid rgba(16,185,129,0.08)';
+        }
+
+        function checkPwMatch() {
+            const newPw = pwInput.value;
+            const c = confirmInput.value;
+            if (newPw && newPw !== c) {
+                warn.style.display = 'block';
+                return false;
+            }
+            warn.style.display = 'none';
+            return true;
+        }
+        pwInput.addEventListener('input', checkPwMatch);
+        confirmInput.addEventListener('input', checkPwMatch);
+
+        async function uploadProfilePictureIfAny() {
+            const fileInput = document.getElementById('uploadPic');
+            const file = fileInput?.files?.[0];
+            if (!file) return null;
+
+            const fd = new FormData();
+            fd.append('file', file);
+
+            const res = await fetch('/upload/profile-picture', { method: 'POST', body: fd });
+            if (!res.ok) {
+                const text = await res.text().catch(() => res.statusText || 'Upload failed');
+                throw new Error(text || 'Upload failed');
+            }
+            const data = await res.json();
+            if (!data || !data.url) throw new Error('Upload returned invalid response');
+            document.getElementById('PictureUrl').value = data.url;
+            const pfp = document.getElementById('pfp');
+            if (pfp) pfp.src = data.url;
+            return data.url;
+        }
+
+        function getAntiForgeryHeader() {
+            // MVC default token name is __RequestVerificationToken rendered by @Html.AntiForgeryToken()
+            const tokenInput = form.querySelector('input[name="__RequestVerificationToken"]');
+            if (tokenInput && tokenInput.value) {
+                return { 'RequestVerificationToken': tokenInput.value };
+            }
+            return {};
+        }
+
+        form.addEventListener('submit', async function (e) {
+            e.preventDefault();
+            showMessage('');
+
+            if (!checkPwMatch()) {
+                showMessage('New password and confirmation do not match.', true);
+                return;
+            }
+
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn?.textContent;
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.style.opacity = '0.7';
+                submitBtn.textContent = 'Saving...';
+            }
+
+            try {
+                await uploadProfilePictureIfAny();
+
+                const formData = new FormData(form);
+
+                const headers = Object.assign({ 'X-Requested-With': 'XMLHttpRequest' }, getAntiForgeryHeader());
+
+                const resp = await fetch(form.action || '/profile-edit', {
+                    method: 'POST',
+                    headers: headers,
+                    body: formData
+                });
+
+                let json = null;
+                try { json = await resp.json(); } catch { json = null; }
+
+                if (!resp.ok) {
+                    const msg = (json && (json.message || json.Message || json.error)) || resp.statusText || 'Save failed';
+                    showMessage(msg, true);
+                } else {
+                    const successMessage = (json && (json.message || 'Profile updated.')) || 'Profile updated.';
+                    showMessage(successMessage, false);
+
+                    if (json && json.user) {
+                        const u = json.user;
+                        if (u.Name) document.querySelector('input[name="Name"]').value = u.Name;
+                        if (u.Email) document.querySelector('input[name="Email"]').value = u.Email;
+                        if (u.Phone) document.querySelector('input[name="Phone"]').value = u.Phone;
+                        if (u.PictureUrl) {
+                            const p = document.getElementById('pfp');
+                            if (p) p.src = u.PictureUrl;
+                            document.getElementById('PictureUrl').value = u.PictureUrl;
+                        }
+                    }
+
+                    const current = document.querySelector('input[name="CurrentPassword"]');
+                    if (current) current.value = '';
+                    if (pwInput) pwInput.value = '';
+                    confirmInput.value = '';
+                }
+            } catch (err) {
+                console.error(err);
+                showMessage(err?.message || 'An error occurred while saving.', true);
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.style.opacity = '1';
+                    submitBtn.textContent = originalBtnText || 'Save Changes';
+                }
+            }
+        }, { passive: false });
+
+        window.uploadAndSet = async function () {
+            try {
+                await uploadProfilePictureIfAny();
+                showMessage('Picture uploaded. Click Save Changes to persist profile.', false);
+            } catch (err) {
+                console.error(err);
+                showMessage('Upload failed: ' + (err?.message || ''), true);
+            }
+        };
+    });
+</script>
+
+
+<style>
+    section:hover {
+        transform: translateY(-6px) rotateX(2deg);
+        box-shadow: 0 30px 70px rgba(0,0,0,0.5), 0 10px 25px rgba(0,0,0,0.35);
+        border-color: rgba(255,255,255,0.25);
+    }
+
+    button:hover, a:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px rgba(0,0,0,0.4);
+    }
+
+    input:focus {
+        border-color: #3b82f6;
+        box-shadow: 0 0 0 3px rgba(59,130,246,0.35);
+        background: #1e293b;
+    }
+
+    @@keyframes float {
+        0%, 100% {
+            transform: translateY(0px) rotate(0deg);
+        }
+
+        50% {
+            transform: translateY(-20px) rotate(180deg);
+        }
+    }
+
+    @@keyframes sway {
+        0%, 100% {
+            transform: rotate(-5deg);
+        }
+
+        50% {
+            transform: rotate(5deg);
+        }
+    }
+
+    @@keyframes drift {
+        0% {
+            transform: translateX(0) rotate(0deg);
+        }
+
+        100% {
+            transform: translateX(100px) rotate(360deg);
+        }
+    }
+
+    @@keyframes pulse {
+        0%, 100% {
+            opacity: 0.7;
+            transform: scale(1);
+        }
+
+        50% {
+            opacity: 1;
+            transform: scale(1.15);
+        }
+    }
+
+    @@keyframes wave {
+        0% {
+            transform: translateX(-50%) translateY(0px);
+        }
+
+        50% {
+            transform: translateX(-50%) translateY(-5px);
+        }
+
+        100% {
+            transform: translateX(-50%) translateY(0px);
+        }
+    }
+
+    @@keyframes entrance {
+        from {
+            opacity: 0;
+            transform: scale(0.95) translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+        }
+    }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>

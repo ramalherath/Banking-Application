@@ -1,0 +1,409 @@
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\BankRestified\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.BusinessWebAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.BusinessWebAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.BusinessWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BusinessWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BusinessWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.staticwebassets.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.exe
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.deps.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.runtimeconfig.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\BusinessWebAPI.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfoInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.AssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\scopedcss\bundle\BusinessWebAPI.styles.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.BusinessWebAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.BusinessWebAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.BusinessWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BusinessWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BusinessWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\Business.DC78C8EB.Up2Date
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\refint\BusinessWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\BusinessWebAPI.genruntimeconfig.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\BusinessWebAPI\obj\Debug\net8.0\ref\BusinessWebAPI.dll

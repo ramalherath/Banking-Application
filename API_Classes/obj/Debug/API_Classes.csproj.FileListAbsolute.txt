@@ -1,0 +1,42 @@
+D:\3rd yr subjects\DC\BankRestified\API_Classes\obj\Debug\API_Classes.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\BankRestified\API_Classes\obj\Debug\API_Classes.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\BankRestified\API_Classes\bin\Debug\API_Classes.dll
+D:\3rd yr subjects\DC\BankRestified\API_Classes\bin\Debug\API_Classes.pdb
+D:\3rd yr subjects\DC\BankRestified\API_Classes\obj\Debug\API_Classes.dll
+D:\3rd yr subjects\DC\BankRestified\API_Classes\obj\Debug\API_Classes.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\API_Classes\bin\Debug\API_Classes.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\API_Classes\bin\Debug\API_Classes.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\API_Classes\obj\Debug\API_Classes.csproj.AssemblyReference.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\API_Classes\obj\Debug\API_Classes.csproj.CoreCompileInputs.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\API_Classes\obj\Debug\API_Classes.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\API_Classes\obj\Debug\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\API_Classes\bin\Debug\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\API_Classes\bin\Debug\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\API_Classes\obj\Debug\API_Classes.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\API_Classes\obj\Debug\API_Classes.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\API_Classes\obj\Debug\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\API_Classes\obj\Debug\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\API_Classes\bin\Debug\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\API_Classes\bin\Debug\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\API_Classes\obj\Debug\API_Classes.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\API_Classes\obj\Debug\API_Classes.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\API_Classes\obj\Debug\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\API_Classes\obj\Debug\API_Classes.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\API_Classes\bin\Debug\API_Classes.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\API_Classes\bin\Debug\API_Classes.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\API_Classes\obj\Debug\API_Classes.csproj.AssemblyReference.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\API_Classes\obj\Debug\API_Classes.csproj.CoreCompileInputs.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\API_Classes\obj\Debug\API_Classes.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\API_Classes\obj\Debug\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\API_Classes\bin\Debug\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\API_Classes\bin\Debug\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\API_Classes\obj\Debug\API_Classes.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\API_Classes\obj\Debug\API_Classes.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\API_Classes\obj\Debug\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\API_Classes\obj\Debug\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\API_Classes\bin\Debug\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\API_Classes\bin\Debug\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\API_Classes\obj\Debug\API_Classes.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\API_Classes\obj\Debug\API_Classes.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\API_Classes\obj\Debug\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\API_Classes\obj\Debug\API_Classes.pdb

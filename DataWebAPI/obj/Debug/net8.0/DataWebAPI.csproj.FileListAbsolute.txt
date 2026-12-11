@@ -1,0 +1,728 @@
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\BankRestified\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\appsettings.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+C:\CURTIN WORK\DC\assignment2\BankRestified\BankRestified\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified2\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\BankRestified3\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login2\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_login3\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\appsettings.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+D:\3rd yr subjects\DC\ASSI\ASSI_DC2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+C:\Users\Himath\Downloads\with_clear_Use_summery_changing\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.DataWebAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.DataWebAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.DataWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DataWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DataWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\with_clear_Use_summery_changing\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\DataWebAPI.staticwebassets.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\DataWebAPI.exe
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\DataWebAPI.deps.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\DataWebAPI.runtimeconfig.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\DataWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\DataWebAPI.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\API_Classes.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\bin\Debug\net8.0\API_Classes.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfoInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.AssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\scopedcss\bundle\DataWebAPI.styles.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.DataWebAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.DataWebAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.DataWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DataWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DataWebAPI.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.csproj.Up2Date
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\refint\DataWebAPI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\DataWebAPI.genruntimeconfig.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\Banking app\DataWebAPI\obj\Debug\net8.0\ref\DataWebAPI.dll

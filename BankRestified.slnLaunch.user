@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "DataWebAPI\\DataWebAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BusinessWebAPI\\BusinessWebAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BankWebApp\\BankWebApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

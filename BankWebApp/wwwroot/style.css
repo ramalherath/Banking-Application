@@ -1,0 +1,12 @@
+﻿body {
+    font-family: Arial, sans-serif;
+}
+
+.alert {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    margin: 5px;
+}

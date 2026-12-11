@@ -1,0 +1,229 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\Images\\default-profile.png",
+      "PackagePath": "staticwebassets\\Images\\default-profile.png"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\style.css",
+      "PackagePath": "staticwebassets\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\1eef8c14-c766-45d9-aaa0-a6fea821aba5.jpg",
+      "PackagePath": "staticwebassets\\uploads\\1eef8c14-c766-45d9-aaa0-a6fea821aba5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\28cf7cb2-ff48-4551-9665-cc178382afe2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\28cf7cb2-ff48-4551-9665-cc178382afe2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\2b3ba9a2-61d4-43c1-be97-5da73c212766.jpg",
+      "PackagePath": "staticwebassets\\uploads\\2b3ba9a2-61d4-43c1-be97-5da73c212766.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\5aaef6bd-7184-4f11-bd68-0968a579ea17.jpg",
+      "PackagePath": "staticwebassets\\uploads\\5aaef6bd-7184-4f11-bd68-0968a579ea17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\657a42eb-d3b3-4536-9867-5287fe9230f1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\657a42eb-d3b3-4536-9867-5287fe9230f1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\bd102614-d093-4db1-830e-0438f26f400f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\bd102614-d093-4db1-830e-0438f26f400f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\c53c8974-ec99-40fe-9b83-239df825907f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\c53c8974-ec99-40fe-9b83-239df825907f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d5e7f08c-74c7-4eeb-a978-ae8a0c17c2a1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\e1617c06-774a-4cfe-b806-4be8f8898bd7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e1617c06-774a-4cfe-b806-4be8f8898bd7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.jpg",
+      "PackagePath": "staticwebassets\\uploads\\ebefd779-4a30-4fa6-ab04-a9f6d9aa4930.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\f69fcf87-7bad-47f7-a17d-8172780dae27.jpg",
+      "PackagePath": "staticwebassets\\uploads\\f69fcf87-7bad-47f7-a17d-8172780dae27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\fc6827f0-319e-4838-8893-1fb8853cf18d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\fc6827f0-319e-4838-8893-1fb8853cf18d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.png",
+      "PackagePath": "staticwebassets\\uploads\\pfp_065eaf79a0dd419f9b4f24f8e1a6e5d2.png"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_0876d5707b4c4380a45916ffdeaa2884.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_0876d5707b4c4380a45916ffdeaa2884.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_0ef64bca8873488f879436abd4531f58.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_0ef64bca8873488f879436abd4531f58.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_1afad120436a4af992335b69d3e56313.png",
+      "PackagePath": "staticwebassets\\uploads\\pfp_1afad120436a4af992335b69d3e56313.png"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_1d8a1ce738974eb6861d0ce7a915724d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_1d8a1ce738974eb6861d0ce7a915724d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_2da6886d38e743a29ce2adead06dee90.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_2da6886d38e743a29ce2adead06dee90.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_37254306631343999fc836c118f06633.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_37254306631343999fc836c118f06633.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_400684f950ea4f4ca0009100211dc924.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_400684f950ea4f4ca0009100211dc924.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_48ca21762e9e4e1a9fdee323146db7a1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_48ca21762e9e4e1a9fdee323146db7a1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_49aaa0662f9c4ecd98aa898bfadb3423.webp",
+      "PackagePath": "staticwebassets\\uploads\\pfp_49aaa0662f9c4ecd98aa898bfadb3423.webp"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_4c645e900b0a437b9063f0221bb8621d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_4c645e900b0a437b9063f0221bb8621d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_51ac4073d559416380d3d3998f7ee280.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_51ac4073d559416380d3d3998f7ee280.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_531d508618814957a23f1b7056789614.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_531d508618814957a23f1b7056789614.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_5853860bf3bf40e89f8353837d8b6c7f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_5853860bf3bf40e89f8353837d8b6c7f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_5c4f19b82d9b4dd39265e68a5db2d53f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_5c4f19b82d9b4dd39265e68a5db2d53f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6359d79ae05a4a3ebc08044e4a815a08.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_6359d79ae05a4a3ebc08044e4a815a08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6448ef9b20ad4d0c8fa21c14823b1146.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_6448ef9b20ad4d0c8fa21c14823b1146.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_6796ab1314404c3196cbf4c875ecc84a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_6796ab1314404c3196cbf4c875ecc84a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_70e395ae98134de3a093ef78fb38cc82.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_70e395ae98134de3a093ef78fb38cc82.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_73d2fab55c794bbd9b33a9214bb314f0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_73d2fab55c794bbd9b33a9214bb314f0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_75615373437547cc92ff0ba8c016b4ba.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_75615373437547cc92ff0ba8c016b4ba.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_7885405176464d788bb1a930d9e5aeb0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_7885405176464d788bb1a930d9e5aeb0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_8b0b0ac0bd9e40cabc93c210d7ca87de.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_94787bc06cc3486eab1df026ef992a0d.png",
+      "PackagePath": "staticwebassets\\uploads\\pfp_94787bc06cc3486eab1df026ef992a0d.png"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_965aee3e69a84152ba94710949107229.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_965aee3e69a84152ba94710949107229.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_9a4774d28064440f8ad966096c7f05a3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_9a4774d28064440f8ad966096c7f05a3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_b84abf1fac174ea09a441ea752e9b88b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_b84abf1fac174ea09a441ea752e9b88b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_bd050558fefb4b32999f4f74ab4b8a93.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_bd050558fefb4b32999f4f74ab4b8a93.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_cc026c6b8e4b48e28aef9f28a3456714.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_cc026c6b8e4b48e28aef9f28a3456714.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_cf4f0dd74ba0415cba074af10303ccbb.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_cf4f0dd74ba0415cba074af10303ccbb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_d586a93da1494b85ab3412c25d685f76.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_d586a93da1494b85ab3412c25d685f76.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_dd76d6e125094116ab424f9874976d63.png",
+      "PackagePath": "staticwebassets\\uploads\\pfp_dd76d6e125094116ab424f9874976d63.png"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_e2a5d2c63b674de98bee0e52ddf0e666.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_e2a5d2c63b674de98bee0e52ddf0e666.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_e93ba0cb3dde44f689bf13517f5c576f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_e93ba0cb3dde44f689bf13517f5c576f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_f291ffc9e6684bd984523023fc94f6b7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_f291ffc9e6684bd984523023fc94f6b7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_fb3684414969416ba26d4c063717c8e4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_fb3684414969416ba26d4c063717c8e4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\Banking app\\BankWebApp\\wwwroot\\uploads\\pfp_ff90abfb597241febefcce07c79cae68.jpg",
+      "PackagePath": "staticwebassets\\uploads\\pfp_ff90abfb597241febefcce07c79cae68.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BankWebApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BankWebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BankWebApp.props",
+      "PackagePath": "build\\BankWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BankWebApp.props",
+      "PackagePath": "buildMultiTargeting\\BankWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BankWebApp.props",
+      "PackagePath": "buildTransitive\\BankWebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

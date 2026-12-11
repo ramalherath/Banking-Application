@@ -1,0 +1,937 @@
+﻿@using API_Classes
+@model BankWebApp.ViewModels.UserDashboardVM
+@{
+    ViewData["Title"] = "User Dashboard - Manage Your Finances Securely";
+    var hasAccount = Model.SelectedAccount != null;
+
+    var profilePic = string.IsNullOrWhiteSpace(Model.User.PictureUrl)
+        ? Url.Content("~/images/default-profile.png")
+        : Model.User.PictureUrl;
+}
+
+<div style="
+    min-height: 100vh;
+    padding: 80px 0 40px;
+    background:
+      radial-gradient(1100px 800px at 100% 10%, rgba(59,130,246,0.25) 0%, rgba(59,130,246,0) 65%),
+      radial-gradient(900px 700px at 0% 90%, rgba(20,184,166,0.22) 0%, rgba(20,184,166,0) 60%),
+      linear-gradient(145deg, #0a1a2c 0%, #1e293b 50%, #0a1a2c 100%);
+    font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+    position: relative;
+    overflow: hidden;
+    color: #e2e8f0;
+">
+
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background:
+          repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(59,130,246,0.03) 2px, rgba(59,130,246,0.03) 4px),
+          radial-gradient(circle at 50% 50%, rgba(0,0,0,0.4), transparent 75%);
+        opacity: 0.7;
+        pointer-events: none;
+        z-index: 0;
+    ">
+
+        <div style="position: absolute; top: 15%; left: 5%; width: 24px; height: 24px; background: #14b8a6; border-radius: 50%; box-shadow: 0 0 12px rgba(20,184,166,0.7); animation: float 5s ease-in-out infinite;"></div>
+        <div style="position: absolute; top: 55%; left: 85%; width: 20px; height: 20px; background: #0ea5e9; border-radius: 50%; box-shadow: 0 0 10px rgba(14,165,233,0.7); animation: float 7s ease-in-out infinite reverse;"></div>
+        <div style="position: absolute; top: 75%; left: 15%; width: 22px; height: 22px; background: #3b82f6; border-radius: 50%; box-shadow: 0 0 11px rgba(59,130,246,0.7); animation: float 6s ease-in-out infinite;"></div>
+        <div style="position: absolute; top: 40%; left: 90%; width: 18px; height: 18px; background: #f59e0b; border-radius: 50%; box-shadow: 0 0 9px rgba(245,158,11,0.7); animation: float 9s ease-in-out infinite reverse;"></div>
+
+        <div style="position: absolute; top: 25%; right: 10%; animation: sway 8s ease-in-out infinite;">
+            <div style="width: 24px; height: 24px; background: #10b981; border-radius: 50% 50% 0 0; position: relative;"></div>
+            <div style="position: absolute; top: 12px; left: -6px; width: 0; height: 0; border-left: 12px solid transparent; border-right: 12px solid transparent; border-top: 16px solid #059669; box-shadow: 0 0 8px rgba(16,185,129,0.6);"></div>
+        </div>
+        <div style="position: absolute; top: 65%; left: 5%; animation: sway 10s ease-in-out infinite reverse;">
+            <div style="width: 20px; height: 20px; background: #f59e0b; border-radius: 50% 50% 0 0; position: relative;"></div>
+            <div style="position: absolute; top: 10px; left: -5px; width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-top: 14px solid #d97706; box-shadow: 0 0 7px rgba(245,158,11,0.6);"></div>
+        </div>
+
+        <div style="position: absolute; top: 35%; left: 20%; width: 32px; height: 16px; background: linear-gradient(90deg, #10b981, #059669); border-radius: 4px; box-shadow: 0 0 6px rgba(16,185,129,0.5); animation: drift 12s linear infinite;">
+            <div style="position: absolute; top: 2px; left: 4px; width: 24px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+            <div style="position: absolute; top: 6px; left: 4px; width: 24px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+            <div style="position: absolute; top: 10px; left: 4px; width: 24px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+        </div>
+        <div style="position: absolute; top: 70%; right: 25%; width: 28px; height: 14px; background: linear-gradient(90deg, #3b82f6, #2563eb); border-radius: 4px; box-shadow: 0 0 6px rgba(59,130,246,0.5); animation: drift 14s linear infinite reverse;">
+            <div style="position: absolute; top: 2px; left: 4px; width: 20px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+            <div style="position: absolute; top: 5px; left: 4px; width: 20px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+            <div style="position: absolute; top: 9px; left: 4px; width: 20px; height: 1px; background: rgba(255,255,255,0.3);"></div>
+        </div>
+
+        <div style="position: absolute; top: 45%; left: 75%; animation: pulse 5s ease-in-out infinite;">
+            <div style="width: 20px; height: 24px; background: #ef4444; border-radius: 2px; position: relative; box-shadow: 0 0 10px rgba(239,68,68,0.6);"></div>
+            <div style="position: absolute; top: -8px; left: 50%; transform: translateX(-50%); width: 12px; height: 12px; border: 2px solid #ef4444; border-bottom: none; border-radius: 12px 12px 0 0;"></div>
+            <div style="position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 2px; height: 8px; background: #ef4444;"></div>
+        </div>
+        <div style="position: absolute; top: 85%; right: 40%; animation: pulse 6s ease-in-out infinite reverse;">
+            <div style="width: 18px; height: 22px; background: #10b981; border-radius: 2px; position: relative; box-shadow: 0 0 9px rgba(16,185,129,0.6);"></div>
+            <div style="position: absolute; top: -7px; left: 50%; transform: translateX(-50%); width: 10px; height: 10px; border: 2px solid #10b981; border-bottom: none; border-radius: 10px 10px 0 0;"></div>
+            <div style="position: absolute; top: 7px; left: 50%; transform: translateX(-50%); width: 2px; height: 7px; background: #10b981;"></div>
+        </div>
+
+        <div style="position: absolute; top: 30%; right: 15%; width: 30px; height: 24px; border: 2px solid #ef4444; border-radius: 4px 4px 2px 2px; background: rgba(239,68,68,0.1); box-shadow: 0 0 15px rgba(239,68,68,0.6); animation: pulse 4s ease-in-out infinite;"></div>
+
+        <svg style="position: absolute; bottom: 10%; left: 50%; transform: translateX(-50%); width: 200px; height: 60px; opacity: 0.4; animation: wave 10s linear infinite;" viewBox="0 0 200 60">
+            <path d="M0 30 Q50 10 100 30 T200 30" stroke="#3b82f6" stroke-width="3" fill="none" />
+            <path d="M0 40 Q60 20 120 40 T200 40" stroke="#14b8a6" stroke-width="2" fill="none" opacity="0.7" />
+        </svg>
+    </div>
+    <main style="width: min(1200px, 96vw); margin: 0 auto; position: relative; z-index: 1;">
+
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; padding: 16px; background: rgba(30,41,59,0.6); border-radius: 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.1);">
+            <h2 style="margin: 0; font-size: 2rem; font-weight: 800; color: #f8fafc; letter-spacing: -0.4px;">User Dashboard</h2>
+            <a asp-action="Logout" style="
+                padding: 12px 24px;
+                border-radius: 12px;
+                text-decoration: none;
+                background: linear-gradient(145deg, #ef4444, #dc2626);
+                color: #fff;
+                font-weight: 700;
+                box-shadow: 0 10px 24px rgba(239,68,68,0.4);
+                transition: all 0.25s ease;
+            ">Logout</a>
+        </div>
+
+        <section style="
+            padding: 48px;
+            border-radius: 32px;
+            background: linear-gradient(145deg, rgba(30,41,59,0.95), rgba(15,23,42,0.85));
+            border: 1px solid rgba(255,255,255,0.15);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4), 0 8px 20px rgba(0,0,0,0.25);
+            backdrop-filter: blur(16px);
+            margin-bottom: 32px;
+            transition: all 0.3s ease;
+            animation: entrance 0.8s ease-out;
+        ">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px;">
+                <h3 style="margin: 0; font-size: 1.8rem; font-weight: 700; color: #f1f5f9;">User Profile</h3>
+                <a href="/profile-edit" style="
+                    padding: 10px 20px;
+                    border-radius: 12px;
+                    text-decoration: none;
+                    background: linear-gradient(145deg, #3b82f6, #2563eb);
+                    color: #fff;
+                    font-weight: 600;
+                    box-shadow: 0 8px 18px rgba(59,130,246,0.4);
+                    transition: all 0.25s ease;
+                ">Update Profile</a>
+            </div>
+            <div style="display: flex; align-items: start; gap: 24px;">
+                <img style="width: 96px; height: 96px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 12px rgba(255,255,255,0.1);" src="@profilePic" alt="User picture"
+                     onerror="this.src='@Url.Content("~/images/default-profile.png")'; console.log('User image load failed');" />
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; width: 100%;">
+                    <div>
+                        <div style="color: #94a3b8; font-size: 0.875rem; font-weight: 600;">Name</div>
+                        <div style="font-size: 1.25rem; font-weight: 700; color: #f8fafc;">@Model.User.Name</div>
+                    </div>
+                    <div>
+                        <div style="color: #94a3b8; font-size: 0.875rem; font-weight: 600;">Email</div>
+                        <div style="font-size: 1.25rem; font-weight: 700; color: #f8fafc;">@Model.User.Email</div>
+                    </div>
+                    <div>
+                        <div style="color: #94a3b8; font-size: 0.875rem; font-weight: 600;">Phone</div>
+                        <div style="font-size: 1.25rem; font-weight: 700; color: #f8fafc;">@(!string.IsNullOrWhiteSpace(Model.User.Phone) ? Model.User.Phone : "—")</div>
+                    </div>
+                </div>
+            </div>
+            <div style="margin-top: 24px;">
+                <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Upload New Profile Picture</label>
+                <div style="display: flex; gap: 8px;">
+                    <input type="file" id="profilePicFile" accept="image/*" style="
+                        flex-grow: 1;
+                        padding: 12px;
+                        border-radius: 12px;
+                        border: 1px solid #334155;
+                        background: #0f172a;
+                        color: #e2e8f0;
+                    " />
+                    <button style="
+                        padding: 12px 16px;
+                        border-radius: 12px;
+                        background: linear-gradient(145deg, #64748b, #475569);
+                        color: #fff;
+                        font-weight: 600;
+                        border: none;
+                        cursor: pointer;
+                        transition: all 0.25s ease;
+                        box-shadow: 0 6px 12px rgba(100,116,139,0.3);
+                    " type="button" onclick="uploadPic('profilePicFile')">
+                        Upload
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <section style="
+            padding: 48px;
+            border-radius: 32px;
+            background: linear-gradient(145deg, rgba(30,41,59,0.95), rgba(15,23,42,0.85));
+            border: 1px solid rgba(255,255,255,0.15);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4), 0 8px 20px rgba(0,0,0,0.25);
+            backdrop-filter: blur(16px);
+            margin-bottom: 32px;
+            transition: all 0.3s ease;
+            animation: entrance 0.8s ease-out;
+        ">
+            <h3 style="margin-bottom: 32px; font-size: 1.8rem; font-weight: 700; color: #f1f5f9;">Account Summary</h3>
+            <p style="margin-bottom: 24px; color: #d1d5db;">Welcome, @Model.User.Name. Use the sections below to manage your accounts. Select an account to view details.</p>
+            <select id="accountSelect" style="
+                width: 100%;
+                padding: 12px 16px;
+                border-radius: 12px;
+                border: 1px solid #334155;
+                background: #0f172a;
+                color: #e2e8f0;
+                transition: all 0.2s ease;
+                margin-bottom: 16px;
+            ">
+                @foreach (var acc in Model.Accounts)
+                {
+                    <option value="@acc.Id"
+                            selected="@(((Model.SelectedAccount?.Id) ?? 0) == acc.Id)">
+                        @acc.AccountNumber - Balance: @acc.Balance
+                    </option>
+                }
+            </select>
+
+            @if (hasAccount)
+            {
+                <div id="accountSummary" style="margin-bottom: 16px;">
+                    <p style="color: #cbd5e1;">Account Number: <span id="accNumberText" style="font-weight: 600; color: #f8fafc;">@Model.SelectedAccount.AccountNumber</span></p>
+                    <p style="color: #cbd5e1;">Balance: <span id="accBalanceText" style="font-weight: 600; color: #f8fafc;">@Model.SelectedAccount.Balance</span></p>
+                </div>
+                <div id="lowBalanceAlert" style="padding: 16px; border-radius: 12px; background: linear-gradient(145deg, rgba(239,68,68,0.25), rgba(220,38,38,0.2)); color: #fca5a5; font-weight: 600; display:@(Model.SelectedAccount.Balance < 100 ? "block" : "none");">
+                    Warning: Your balance is low! Consider a deposit.
+                </div>
+            }
+            else
+            {
+                <p style="color: #d1d5db;">No accounts found. Contact support.</p>
+            }
+        </section>
+
+
+        <section style="
+            padding: 48px;
+            border-radius: 32px;
+            background: linear-gradient(145deg, rgba(30,41,59,0.95), rgba(15,23,42,0.85));
+            border: 1px solid rgba(255,255,255,0.15);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4), 0 8px 20px rgba(0,0,0,0.25);
+            backdrop-filter: blur(16px);
+            margin-bottom: 32px;
+            transition: all 0.3s ease;
+            animation: entrance 0.8s ease-out;
+        ">
+            <h3 style="margin-bottom: 32px; font-size: 1.8rem; font-weight: 700; color: #f1f5f9;">Transaction History</h3>
+            <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+                <input type="date" id="startDate" title="Start date for filter" style="
+                    padding: 12px 16px;
+                    border-radius: 12px;
+                    border: 1px solid #334155;
+                    background: #0f172a;
+                    color: #e2e8f0;
+                    transition: all 0.2s ease;
+                    max-width: 200px;
+                " />
+                <span style="color: #94a3b8;">to</span>
+                <input type="date" id="endDate" title="End date for filter" style="
+                    padding: 12px 16px;
+                    border-radius: 12px;
+                    border: 1px solid #334155;
+                    background: #0f172a;
+                    color: #e2e8f0;
+                    transition: all 0.2s ease;
+                    max-width: 200px;
+                " />
+                <button id="btnFilter" style="
+                    padding: 12px 20px;
+                    border-radius: 12px;
+                    background: linear-gradient(145deg, #3b82f6, #2563eb);
+                    color: #fff;
+                    font-weight: 600;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.25s ease;
+                    box-shadow: 0 6px 12px rgba(59,130,246,0.3);
+                ">
+                    Filter
+                </button>
+                <button id="btnExport" style="
+                    padding: 12px 20px;
+                    border-radius: 12px;
+                    background: linear-gradient(145deg, #64748b, #475569);
+                    color: #fff;
+                    font-weight: 600;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.25s ease;
+                    box-shadow: 0 6px 12px rgba(100,116,139,0.3);
+                ">
+                    Export to CSV
+                </button>
+            </div>
+            <ul id="transactionList" style="list-style: none; padding: 0; max-height: 400px; overflow-y: auto; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+                @foreach (var tx in Model.Transactions)
+                {
+                    <li data-initial="true" style="padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.05); transition: background 0.2s ease;">@tx.CreatedAtUtc - @tx.Type: @tx.Amount (@tx.Description)</li>
+                }
+            </ul>
+        </section>
+
+
+        <section style="
+    padding: 48px;
+    border-radius: 32px;
+    background: linear-gradient(145deg, rgba(30,41,59,0.95), rgba(15,23,42,0.85));
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4), 0 8px 20px rgba(0,0,0,0.25);
+    backdrop-filter: blur(16px);
+    margin-bottom: 32px;
+    transition: all 0.3s ease;
+    animation: entrance 0.8s ease-out;
+">
+            <h3 style="margin-bottom: 32px; font-size: 1.8rem; font-weight: 700; color: #f1f5f9;">Money Transfer</h3>
+
+
+            <div id="transferMessage" style="display: none; padding: 20px; margin-bottom: 28px; border-radius: 16px; font-weight: 600; text-align: center; box-shadow: 0 8px 20px rgba(0,0,0,0.35); border: 1px solid; animation: fadeIn 0.5s ease;"></div>
+
+            <form id="transferForm" method="post">
+                <div style="margin-bottom: 24px;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">From Account (select your own)</label>
+                    <select id="fromAccountSelect" name="FromAccountNumber" style="
+                width: 100%;
+                padding: 12px 16px;
+                border-radius: 12px;
+                border: 1px solid #334155;
+                background: #0f172a;
+                color: #e2e8f0;
+                transition: all 0.2s ease;
+            " required>
+                        @foreach (var acc in Model.Accounts)
+                        {
+                            <option value="@acc.AccountNumber" data-balance="@acc.Balance">@acc.AccountNumber (Balance: @acc.Balance)</option>
+                        }
+                    </select>
+                    <div id="fromAccountBalance" style="margin-top: 8px; font-size: 0.875rem; color: #94a3b8;">
+                        Available Balance: <span style="font-weight: 600; color: #10b981;">@(Model.Accounts.FirstOrDefault()?.Balance ?? 0)</span>
+                    </div>
+                </div>
+                <div style="margin-bottom: 24px;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">To Account Number (enter recipient's account number)</label>
+                    <input type="text" id="toAccountNumber" name="ToAccountNumber" style="
+                width: 100%;
+                padding: 12px 16px;
+                border-radius: 12px;
+                border: 1px solid #334155;
+                background: #0f172a;
+                color: #e2e8f0;
+                transition: all 0.2s ease;
+            " required title="Enter a valid account number" />
+                    <div id="toAccountInfo" style="margin-top: 8px; font-size: 0.875rem; color: #94a3b8; display: none;">
+                        Account Holder: <span id="toAccountHolder" style="font-weight: 600; color: #3b82f6;"></span>
+                    </div>
+                </div>
+                <div style="margin-bottom: 24px;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Amount (must be positive and ≤ balance)</label>
+                    <input type="number" id="transferAmount" name="Amount" style="
+                width: 100%;
+                padding: 12px 16px;
+                border-radius: 12px;
+                border: 1px solid #334155;
+                background: #0f172a;
+                color: #e2e8f0;
+                transition: all 0.2s ease;
+            " min="0.01" step="0.01" required />
+                    <div id="amountValidation" style="margin-top: 8px; font-size: 0.875rem; color: #ef4444; display: none;"></div>
+                </div>
+                <div style="margin-bottom: 24px;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #bfdbfe;">Description (optional)</label>
+                    <input type="text" id="transferDescription" name="Description" style="
+                width: 100%;
+                padding: 12px 16px;
+                border-radius: 12px;
+                border: 1px solid #334155;
+                background: #0f172a;
+                color: #e2e8f0;
+                transition: all 0.2s ease;
+            " maxlength="100" />
+                    <div style="margin-top: 4px; font-size: 0.75rem; color: #64748b; text-align: right;">
+                        <span id="descriptionLength">0</span>/100 characters
+                    </div>
+                </div>
+                <button type="submit" id="transferButton" style="
+            width: 100%;
+            padding: 16px 24px;
+            border-radius: 14px;
+            background: linear-gradient(145deg, #10b981, #059669);
+            color: #fff;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            box-shadow: 0 10px 24px rgba(16,185,129,0.4);
+        ">
+                    <span id="transferButtonText">Transfer</span>
+                    <div id="transferSpinner" style="display: none; margin-top: 8px;">
+                        <div style="width: 20px; height: 20px; border: 2px solid transparent; border-top: 2px solid #fff; border-radius: 50%; margin: 0 auto; animation: spin 1s linear infinite;"></div>
+                    </div>
+                </button>
+            </form>
+        </section>
+
+    </main>
+</div>
+
+<script>
+    console.log("User Picture URL: '@Model.User.PictureUrl'");
+
+    let currentTransactions = [];
+    const sel = document.getElementById('accountSelect');
+    const accNumberText = document.getElementById('accNumberText');
+    const accBalanceText = document.getElementById('accBalanceText');
+    const lowAlert = document.getElementById('lowBalanceAlert');
+    const txList = document.getElementById('transactionList');
+    const btnFilter = document.getElementById('btnFilter');
+    const btnExport = document.getElementById('btnExport');
+    const startInput = document.getElementById('startDate');
+    const endInput = document.getElementById('endDate');
+
+
+    const transferForm = document.getElementById('transferForm');
+    const transferMessage = document.getElementById('transferMessage');
+    const fromAccountSelect = document.getElementById('fromAccountSelect');
+    const fromAccountBalance = document.getElementById('fromAccountBalance');
+    const toAccountNumber = document.getElementById('toAccountNumber');
+    const toAccountInfo = document.getElementById('toAccountInfo');
+    const toAccountHolder = document.getElementById('toAccountHolder');
+    const transferAmount = document.getElementById('transferAmount');
+    const amountValidation = document.getElementById('amountValidation');
+    const transferDescription = document.getElementById('transferDescription');
+    const descriptionLength = document.getElementById('descriptionLength');
+    const transferButton = document.getElementById('transferButton');
+    const transferButtonText = document.getElementById('transferButtonText');
+    const transferSpinner = document.getElementById('transferSpinner');
+
+
+    let currentSelectedAccountId = document.getElementById('accountSelect')?.value;
+
+    function safeGet(obj, keys) {
+        for (const k of keys) {
+            if (obj == null) continue;
+            if (Object.prototype.hasOwnProperty.call(obj, k)) return obj[k];
+        }
+        return undefined;
+    }
+
+    function renderTransactions(transactions) {
+        currentTransactions = transactions || [];
+        if (!txList) return;
+        txList.innerHTML = '';
+        if (!transactions || transactions.length === 0) {
+            txList.innerHTML = '<li style="padding: 12px; color: #94a3b8;">No transactions for the selected range.</li>';
+            return;
+        }
+        for (const tx of transactions) {
+            const date = safeGet(tx, ['createdAtUtc', 'CreatedAtUtc', 'createdAt', 'CreatedAt']) || '';
+            const type = safeGet(tx, ['type', 'Type']) || '';
+            const amount = safeGet(tx, ['amount', 'Amount']) ?? '';
+            const description = safeGet(tx, ['description', 'Description']) || '';
+            const li = document.createElement('li');
+            li.style.padding = "12px";
+            li.style.borderBottom = "1px solid rgba(255,255,255,0.05)";
+            li.textContent = `${date} - ${type}: ${amount} ${description ? '(' + description + ')' : ''}`;
+            txList.appendChild(li);
+        }
+    }
+
+    async function loadAccount(id, start, end) {
+        if (!id) return;
+        try {
+            const qs = new URLSearchParams();
+            if (start) qs.set('start', start);
+            if (end) qs.set('end', end);
+            const url = `/loadaccount?id=${encodeURIComponent(id)}${qs.toString() ? '&' + qs.toString() : ''}`;
+            const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
+            if (!res.ok) {
+                console.error('loadAccount failed', res.status, await res.text());
+                throw new Error('Failed to load account');
+            }
+            const data = await res.json();
+
+            const account = data?.account ?? null;
+            const transactions = data?.transactions ?? [];
+
+            if (accNumberText) accNumberText.textContent = account?.accountNumber ?? account?.AccountNumber ?? '—';
+            if (accBalanceText) accBalanceText.textContent = (account?.balance ?? account?.Balance ?? '—');
+            if (lowAlert) {
+                const balance = (account?.balance ?? account?.Balance);
+                if (typeof balance === 'number') lowAlert.style.display = balance < 100 ? 'block' : 'none';
+                else lowAlert.style.display = 'none';
+            }
+
+            renderTransactions(transactions);
+        } catch (err) {
+            console.error(err);
+        }
+    }
+
+    function updateFromAccountBalance() {
+        const selectedOption = fromAccountSelect.options[fromAccountSelect.selectedIndex];
+        const balance = selectedOption ? parseFloat(selectedOption.getAttribute('data-balance')) : 0;
+        fromAccountBalance.innerHTML = `Available Balance: <span style="font-weight: 600; color: #10b981;">${balance.toFixed(2)}</span>`;
+
+        validateAmount();
+    }
+
+    function validateAmount() {
+        const amount = parseFloat(transferAmount.value) || 0;
+        const selectedOption = fromAccountSelect.options[fromAccountSelect.selectedIndex];
+        const balance = selectedOption ? parseFloat(selectedOption.getAttribute('data-balance')) : 0;
+
+        amountValidation.style.display = 'none';
+        amountValidation.style.color = '#ef4444';
+
+        if (amount <= 0) {
+            amountValidation.textContent = 'Amount must be greater than 0';
+            amountValidation.style.display = 'block';
+            return false;
+        }
+
+        if (amount > balance) {
+            amountValidation.textContent = `Insufficient funds. Available: ${balance.toFixed(2)}`;
+            amountValidation.style.display = 'block';
+            return false;
+        }
+
+        if (amount > 1000000) {
+            amountValidation.textContent = 'Amount exceeds maximum transfer limit';
+            amountValidation.style.display = 'block';
+            return false;
+        }
+
+        return true;
+    }
+
+    function showMessage(message, isError = false) {
+        transferMessage.textContent = message;
+        transferMessage.style.display = 'block';
+
+        if (isError) {
+            transferMessage.style.background = 'linear-gradient(145deg, rgba(239,68,68,0.25), rgba(220,38,38,0.2))';
+            transferMessage.style.color = '#fca5a5';
+            transferMessage.style.borderColor = 'rgba(239,68,68,0.4)';
+        } else {
+            transferMessage.style.background = 'linear-gradient(145deg, rgba(16,185,129,0.25), rgba(5,150,105,0.2))';
+            transferMessage.style.color = '#86efac';
+            transferMessage.style.borderColor = 'rgba(16,185,129,0.4)';
+        }
+
+        if (!isError) {
+            setTimeout(() => {
+                transferMessage.style.display = 'none';
+            }, 5000);
+        }
+    }
+
+    function updateAccountBalances(updatedAccounts) {
+
+        if (updatedAccounts && Array.isArray(updatedAccounts)) {
+            updatedAccounts.forEach(updatedAccount => {
+
+                const accountOption = Array.from(document.getElementById('accountSelect').options)
+                    .find(opt => opt.value == updatedAccount.id);
+                if (accountOption) {
+                    accountOption.textContent = `${updatedAccount.accountNumber} - Balance: ${updatedAccount.balance}`;
+                }
+
+                const transferOption = Array.from(fromAccountSelect.options)
+                    .find(opt => opt.value === updatedAccount.accountNumber);
+                if (transferOption) {
+                    transferOption.textContent = `${updatedAccount.accountNumber} (Balance: ${updatedAccount.balance})`;
+                    transferOption.setAttribute('data-balance', updatedAccount.balance);
+                }
+
+                if (currentSelectedAccountId == updatedAccount.id) {
+                    if (accNumberText) accNumberText.textContent = updatedAccount.accountNumber;
+                    if (accBalanceText) accBalanceText.textContent = updatedAccount.balance;
+
+
+                    if (lowAlert) {
+                        lowAlert.style.display = updatedAccount.balance < 100 ? 'block' : 'none';
+                    }
+                }
+            });
+
+            updateFromAccountBalance();
+        }
+    }
+
+    async function uploadPic(fileInputId) {
+        const fileInput = document.getElementById(fileInputId);
+        const file = fileInput?.files?.[0];
+        if (!file) {
+            alert('Choose an image first.');
+            return;
+        }
+
+        const maxSize = 10 * 1024 * 1024;
+        if (file.size > maxSize) {
+            alert('File size exceeds 10MB limit.');
+            fileInput.value = '';
+            return;
+        }
+
+        const fd = new FormData();
+        fd.append('file', file);
+        try {
+            const res = await fetch('/upload/profile-picture', { method: 'POST', body: fd });
+            if (!res.ok) {
+                const errorText = await res.text();
+                console.error('Upload response error:', errorText);
+                alert('Upload failed: ' + (errorText || 'Server error'));
+                return;
+            }
+            const data = await res.json();
+            console.log('Upload success:', data);
+
+            const img = document.querySelector('img[alt="User picture"]');
+            if (img) {
+                const timestamp = new Date().getTime();
+                img.src = (data.url || data.Url) + '?t=' + timestamp;
+                img.onerror = function() {
+                    this.src = '@Url.Content("~/images/default-profile.png")';
+                    console.log('Uploaded image failed to load, using default.');
+                };
+            }
+
+            const patchRes = await fetch('/profile-picture', {
+                method: 'PATCH',
+                body: JSON.stringify(data.url || data.Url),
+                headers: { 'Content-Type': 'application/json' }
+            });
+            if (!patchRes.ok) {
+                const text = await patchRes.text();
+                alert('Failed to update profile picture: ' + (text || patchRes.status));
+            } else {
+                alert('Profile picture updated successfully.');
+                location.reload();
+            }
+        } catch (error) {
+            console.error('Upload error:', error);
+            alert('An error occurred during upload. Check console for details.');
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+
+        const initialId = sel?.value;
+        if (initialId) loadAccount(initialId);
+
+        updateFromAccountBalance();
+
+        if (sel) {
+            currentSelectedAccountId = sel.value;
+        }
+    });
+
+    if (sel) {
+        sel.addEventListener('change', () => {
+            const id = sel.value;
+            currentSelectedAccountId = id;
+            loadAccount(id, startInput?.value, endInput?.value);
+        });
+    }
+
+    if (btnFilter) {
+        btnFilter.addEventListener('click', () => {
+            const id = sel?.value;
+            if (!id) return;
+            loadAccount(id, startInput?.value, endInput?.value);
+        });
+    }
+
+    if (btnExport) {
+        btnExport.addEventListener('click', () => {
+            const header = 'Date,Type,Amount,Description\n';
+            const rows = (currentTransactions || []).map(tx => {
+                const date = safeGet(tx, ['createdAtUtc', 'CreatedAtUtc', 'createdAt', 'CreatedAt']) || '';
+                const type = safeGet(tx, ['type', 'Type']) || '';
+                const amount = safeGet(tx, ['amount', 'Amount']) ?? '';
+                const description = (safeGet(tx, ['description', 'Description']) || '').replace(/"/g, '""');
+
+                return `${date},${type},${amount},"${description}"`;
+            }).join('\n');
+            const blob = new Blob([header + rows], { type: 'text/csv' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'transactions.csv';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            window.URL.revokeObjectURL(url);
+        });
+    }
+
+    if (transferForm) {
+        transferForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            if (!validateAmount()) {
+                return;
+            }
+
+            transferButton.disabled = true;
+            transferButtonText.textContent = 'Processing...';
+            if (transferSpinner) transferSpinner.style.display = 'block';
+            transferButton.style.opacity = '0.7';
+
+            try {
+                const transferData = {
+                    FromAccountNumber: fromAccountSelect.value,
+                    ToAccountNumber: toAccountNumber.value,
+                    Amount: parseFloat(transferAmount.value),
+                    Description: transferDescription.value || ''
+                };
+
+                console.log('Sending transfer data:', transferData);
+
+                const response = await fetch('/transfer', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-Requested-With': 'XMLHttpRequest'
+                    },
+                    body: JSON.stringify(transferData)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                console.log('Transfer response:', result);
+
+                if (result.success) {
+                    showMessage(result.message || 'Transfer successful!');
+
+                    if (result.updatedAccounts) {
+                        updateAccountBalances(result.updatedAccounts);
+                    }
+
+                    if (currentSelectedAccountId) {
+                        await loadAccount(currentSelectedAccountId);
+                    }
+
+                    toAccountNumber.value = '';
+                    transferAmount.value = '';
+                    transferDescription.value = '';
+                    updateFromAccountBalance();
+                    descriptionLength.textContent = '0';
+                    toAccountInfo.style.display = 'none';
+
+                } else {
+                    showMessage(result.message || 'Transfer failed. Please try again.', true);
+                }
+
+            } catch (error) {
+                console.error('Transfer error:', error);
+                try {
+                    const errorResponse = await response?.text();
+                    console.error('Error response body:', errorResponse);
+                } catch (e) {
+
+                }
+                showMessage('An error occurred during transfer. Please try again.', true);
+            } finally {
+                transferButton.disabled = false;
+                transferButtonText.textContent = 'Transfer';
+                if (transferSpinner) transferSpinner.style.display = 'none';
+                transferButton.style.opacity = '1';
+            }
+        });
+    }
+
+    if (fromAccountSelect) {
+        fromAccountSelect.addEventListener('change', updateFromAccountBalance);
+    }
+
+    if (transferAmount) {
+        transferAmount.addEventListener('input', validateAmount);
+        transferAmount.addEventListener('blur', validateAmount);
+    }
+
+    if (transferDescription) {
+        transferDescription.addEventListener('input', (e) => {
+            descriptionLength.textContent = e.target.value.length;
+        });
+    }
+
+    if (toAccountNumber) {
+        let accountCheckTimeout;
+        toAccountNumber.addEventListener('input', (e) => {
+            clearTimeout(accountCheckTimeout);
+            const accountNumber = e.target.value.trim();
+
+            if (accountNumber.length >= 5) {
+                accountCheckTimeout = setTimeout(async () => {
+                    try {
+                        const response = await fetch(`/admin/search-account?no=${encodeURIComponent(accountNumber)}`);
+                        if (response.ok) {
+                            const data = await response.json();
+                            toAccountHolder.textContent = data.user?.name || 'Unknown Account';
+                            toAccountInfo.style.display = 'block';
+                        } else {
+                            toAccountInfo.style.display = 'none';
+                        }
+                    } catch (error) {
+                        toAccountInfo.style.display = 'none';
+                    }
+                }, 500);
+            } else {
+                toAccountInfo.style.display = 'none';
+            }
+        });
+    }
+</script>
+
+<style>
+    section:hover {
+        transform: translateY(-6px) rotateX(2deg);
+        box-shadow: 0 30px 70px rgba(0,0,0,0.5), 0 10px 25px rgba(0,0,0,0.35);
+        border-color: rgba(255,255,255,0.25);
+    }
+
+    button:hover, a:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px rgba(0,0,0,0.4);
+    }
+
+    input:focus, select:focus {
+        border-color: #3b82f6;
+        box-shadow: 0 0 0 3px rgba(59,130,246,0.35);
+        background: #1e293b;
+    }
+
+    li:hover {
+        background: rgba(59,130,246,0.1);
+    }
+
+    @@keyframes float {
+        0%, 100% {
+            transform: translateY(0px) rotate(0deg);
+        }
+
+        50% {
+            transform: translateY(-20px) rotate(180deg);
+        }
+    }
+
+    @@keyframes sway {
+        0%, 100% {
+            transform: rotate(-5deg);
+        }
+
+        50% {
+            transform: rotate(5deg);
+        }
+    }
+
+    @@keyframes drift {
+        0% {
+            transform: translateX(0) rotate(0deg);
+        }
+
+        100% {
+            transform: translateX(100px) rotate(360deg);
+        }
+    }
+
+    @@keyframes pulse {
+        0%, 100% {
+            opacity: 0.7;
+            transform: scale(1);
+        }
+
+        50% {
+            opacity: 1;
+            transform: scale(1.15);
+        }
+    }
+
+    @@keyframes wave {
+        0% {
+            transform: translateX(-50%) translateY(0px);
+        }
+
+        50% {
+            transform: translateX(-50%) translateY(-5px);
+        }
+
+        100% {
+            transform: translateX(-50%) translateY(0px);
+        }
+    }
+
+    @@keyframes entrance {
+        from {
+            opacity: 0;
+            transform: scale(0.95) translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+        }
+    }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @@keyframes spin {
+        0% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    #accBalanceText, #fromAccountBalance span {
+        transition: all 0.3s ease;
+    }
+
+    .balance-update {
+        animation: pulse-green 0.6s ease;
+    }
+
+    @@keyframes pulse-green {
+        0% {
+            color: #10b981;
+        }
+
+        50% {
+            color: #34d399;
+            transform: scale(1.05);
+        }
+
+        100% {
+            color: #10b981;
+        }
+    }
+</style>
